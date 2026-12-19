@@ -82,7 +82,7 @@
   "config/settings-page-two-columns": "true",
   "config/speedtest-timeout": "5000",
   "config/hide-unavailable-proxies": "false",
-  "config/two-columns": "false",
+  "config/two-columns": "true",
   "config/group-test-urls": "[]",
   "config/proxy-folders": "{\"folders\":[{\"id\":\"builtin-strategy\",\"name\":\"folder_builtin_strategy\",\"order\":0,\"rules\":[{\"type\":\"auto\",\"value\":\"hasGroup\"}],\"manualIncludes\":[]},{\"id\":\"builtin-nodes\",\"name\":\"folder_builtin_nodes\",\"order\":1,\"rules\":[{\"type\":\"auto\",\"value\":\"nodeOnly\"}],\"manualIncludes\":[]}],\"activeId\":\"__all__\",\"seeded\":true}",
   "config/icon-reflect-list": "[]",
