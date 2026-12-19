@@ -14,7 +14,7 @@
   "config/truncate-proxy-name": "true",
   "config/ipv6-test": "false",
   "config/log-level": "error",
-  "config/proxy-folder-mode-setting": "auto",
+  "config/proxy-folder-mode-setting": "false",
   "config/show-statistics-when-sidebar-collapsed": "true",
   "config/speedtest-mode": "dashboard",
   "config/min-proxy-card-width": "130",
